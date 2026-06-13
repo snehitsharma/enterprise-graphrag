@@ -1,0 +1,36 @@
+# API
+fastapi
+uvicorn
+
+# LangGraph
+langgraph
+langchain
+langchain-groq
+
+# LLM
+groq
+
+# Embeddings
+google-generativeai
+
+# Vector DB
+qdrant-client
+
+# Graph DB
+neo4j
+
+# Reranker
+sentence-transformers
+
+# Tokenizer
+tiktoken
+
+# Source connectors
+atlassian-python-api
+notion-client
+slack-sdk
+
+# Utils
+python-dotenv
+numpy
+pydantic
